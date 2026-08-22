@@ -1,0 +1,4 @@
+C:\Users\javie\Desktop\BST_lab2\obj\Debug\net8.0\BST_Javier_Velasquez.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javie\Desktop\BST_lab2\obj\Debug\net8.0\BST_Javier_Velasquez.AssemblyInfoInputs.cache
+C:\Users\javie\Desktop\BST_lab2\obj\Debug\net8.0\BST_Javier_Velasquez.AssemblyInfo.cs
+C:\Users\javie\Desktop\BST_lab2\obj\Debug\net8.0\BST_Javier_Velasquez.csproj.CoreCompileInputs.cache
